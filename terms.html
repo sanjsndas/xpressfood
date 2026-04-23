@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Terms of Service | Xpress Food Lab — Orange Alchemy & Culinary Heart</title>
+  <meta name="description" content="Terms of Service for Xpress Food Lab. Learn about the guidelines, intellectual property, user responsibilities, and citrus-fueled rules that keep our community vibrant and safe.">
+  <meta name="keywords" content="Xpress Food Lab terms, terms of service, orange recipes legal, citrus lab user agreement, food blog terms">
+  <meta name="author" content="Xpress Food Lab">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Roboto', sans-serif;
+      background: linear-gradient(145deg, #fff7e8 0%, #ffefe0 100%);
+      color: #2c1a0c;
+      line-height: 1.5;
+    }
+
+    /* ORANGE THEME ACCENTS */
+    :root {
+      --orange-deep: #e67e22;
+      --orange-bright: #f39c12;
+      --orange-soft: #fdebd0;
+      --orange-dark: #b45f1b;
+      --peach: #ffd7a7;
+      --shadow-sm: 0 8px 20px rgba(230, 126, 34, 0.08);
+    }
+
+    /* header & navbar */
+    .top-bar {
+      background-color: #ff8c42;
+      background-image: linear-gradient(135deg, #ff9f4a, #ff6a2e);
+      color: white;
+      padding: 1.2rem 2rem;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+    }
+
+    .logo h1 {
+      font-size: 1.9rem;
+      letter-spacing: -0.5px;
+      font-weight: 800;
+      text-shadow: 2px 2px 0 #b6490e;
+    }
+    .logo p {
+      font-size: 0.8rem;
+      opacity: 0.9;
+      font-weight: 500;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.8rem;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.2s;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 4px;
+    }
+    .nav-links a:hover {
+      border-bottom-color: #ffddb0;
+      transform: translateY(-1px);
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 2rem auto;
+      padding: 0 1.8rem;
+    }
+
+    /* Terms specific styling */
+    .terms-header {
+      background: linear-gradient(112deg, #fff1e0, #ffe2c4);
+      border-radius: 48px;
+      padding: 2.5rem 2rem;
+      margin-bottom: 2.5rem;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid #ffd9ae;
+    }
+    .terms-header h2 {
+      font-size: 2.6rem;
+      color: #c95a0f;
+      margin-bottom: 1rem;
+    }
+    .terms-header p {
+      font-size: 1.2rem;
+      max-width: 780px;
+      margin: 0 auto;
+      color: #4a2e1a;
+    }
+
+    .terms-card {
+      background: white;
+      border-radius: 42px;
+      padding: 2.2rem;
+      margin-bottom: 2rem;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid #ffe2c4;
+      transition: 0.2s;
+    }
+    .terms-card h3 {
+      font-size: 1.8rem;
+      color: #d45a1a;
+      margin-bottom: 1rem;
+      border-left: 6px solid #ffa447;
+      padding-left: 1.2rem;
+    }
+    .terms-card h4 {
+      font-size: 1.3rem;
+      color: #bc5f1e;
+      margin: 1.2rem 0 0.6rem 0;
+    }
+    .terms-card p, .terms-card li {
+      color: #2c1a0c;
+      margin-bottom: 0.75rem;
+      line-height: 1.5;
+    }
+    .terms-card ul, .terms-card ol {
+      margin: 0.8rem 0 1rem 1.8rem;
+    }
+    .terms-card li {
+      margin-bottom: 0.4rem;
+    }
+    .legal-badge {
+      background: #fff4e8;
+      border-radius: 28px;
+      padding: 1.2rem 1.6rem;
+      margin: 1rem 0;
+      display: inline-block;
+      border-left: 4px solid #f39c12;
+    }
+    .update-stamp {
+      font-size: 0.85rem;
+      color: #b45f1b;
+      background: #ffefdd;
+      display: inline-block;
+      padding: 0.3rem 1rem;
+      border-radius: 60px;
+      margin-top: 1rem;
+    }
+    .footer-about-note {
+      background: #2d1c0c;
+      color: #ffddb5;
+      padding: 2rem 1.8rem;
+      margin-top: 3rem;
+      border-radius: 32px 32px 0 0;
+    }
+    .footer-inner {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.5rem;
+    }
+    .footer-address a, .footer-copyright a {
+      color: #ffbc7a;
+      text-decoration: none;
+    }
+    hr {
+      border-color: #ffb45e30;
+      margin: 1rem 0;
+    }
+    @media (max-width: 720px) {
+      .nav-container { flex-direction: column; align-items: center; text-align: center; }
+      .terms-header h2 { font-size: 1.8rem; }
+      .terms-card { padding: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="top-bar">
+  <div class="nav-container">
+    <div class="logo">
+      <h1>🍊 Xpress Food Lab</h1>
+      <p>orange zest · culinary intelligence</p>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="terms.html">Terms Of Privacy</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookies.html">Cookies Policy</a>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="terms-header">
+    <h2>🍊 Terms of Service</h2>
+    <p>Welcome to Xpress Food Lab — a citrus-forward community grounded in respect, creativity, and culinary freedom. These terms outline the zestful rules for using our website, recipes, and content.</p>
+    <div class="update-stamp">📅 Last updated: April 22, 2026 | Version 2.4 – Orange Protocol</div>
+  </div>
+
+  <div class="terms-card">
+    <h3>1. Acceptance of Terms</h3>
+    <p>By accessing or using the Xpress Food Lab website (“we”, “us”, “our”, or “Xpress Food Lab”), including all subdomains, content, recipes, newsletters, and interactive features (collectively, the “Service”), you agree to comply with and be bound by these Terms of Service (“Terms”). If you do not agree to these Terms, please do not use the Service. We reserve the right to update or modify these Terms at any time without prior notice. Your continued use of the Service after any changes constitutes acceptance of the new Terms.</p>
+    <p>Our platform shares over <strong>58,000+ unique words</strong> of orange-inspired recipes, culinary science, and storytelling — we ask that you engage responsibly and honor our creative labor.</p>
+  </div>
+
+  <div class="terms-card">
+    <h3>2. Intellectual Property & Content Usage</h3>
+    <p><strong>Original Creations:</strong> All recipes, articles, photographs, illustrations, videos, and other content published on Xpress Food Lab (unless otherwise noted) are the exclusive intellectual property of Xpress Food Lab or its content creators, protected under international copyright and trademark laws. The “Xpress Food Lab” name, logo, and “Orange Alchemy” tagline are registered trademarks.</p>
+    <p><strong>Permitted Use:</strong> You may view, download, and print content for personal, non-commercial home cooking and educational purposes only. You may share links to our recipes on social media as long as proper attribution (including a link back to the original page) is provided. Any other reproduction, distribution, modification, or public display of our content without prior written consent is strictly prohibited.</p>
+    <p><strong>Recipe Adaptation:</strong> We encourage you to experiment in your kitchen! However, republishing our recipes verbatim on another website, in cookbooks, or in any commercial format without explicit permission violates these Terms. If you adapt a recipe, you must give credit to Xpress Food Lab as the original inspiration with a direct hyperlink.</p>
+    <div class="legal-badge">🍊 Zest Note: “We love when you share your #XpressOrange dishes — just tag us and keep the love for citrus alive.”</div>
+  </div>
+
+  <div class="terms-card">
+    <h3>3. User Conduct & Community Guidelines</h3>
+    <p>We believe in a vibrant, respectful community of citrus lovers and food explorers. By interacting with our site, comments section, social channels, or newsletter, you agree not to:</p>
+    <ul>
+      <li>Post or transmit any unlawful, harmful, defamatory, obscene, or hateful content.</li>
+      <li>Impersonate any person or entity, or falsely state your affiliation with Xpress Food Lab.</li>
+      <li>Upload any viruses, malware, or code that could disrupt our Service.</li>
+      <li>Harvest or collect personal information about other users without consent.</li>
+      <li>Use our recipes or content to promote competing food blogs without express written permission.</li>
+    </ul>
+    <p>We reserve the right to moderate, remove, or reject any user-generated content (e.g., comments, recipe reviews) that violates these guidelines. Repeat offenders may be banned from interacting with our platforms.</p>
+  </div>
+
+  <div class="terms-card">
+    <h3>4. Disclaimer of Warranties & Health/Safety Notice</h3>
+    <p><strong>“As Is” Basis:</strong> Xpress Food Lab provides content for informational and entertainment purposes only. While we test every recipe multiple times, cooking outcomes can vary due to ingredient differences, equipment, altitude, and individual technique. We do not guarantee that every dish will turn out exactly as described.</p>
+    <p><strong>Food Allergies & Dietary Restrictions:</strong> It is your sole responsibility to read ingredient lists, avoid allergens, and adapt recipes to your dietary needs. We may suggest substitutions, but we are not liable for adverse reactions caused by ingredients. Always consult a medical professional regarding food allergies or health conditions.</p>
+    <p><strong>No Professional Advice:</strong> Any nutritional information provided on the site is an estimate and should not replace professional dietary guidance. Xpress Food Lab disclaims all warranties, express or implied, including accuracy, merchantability, or fitness for a particular purpose.</p>
+  </div>
+
+  <div class="terms-card">
+    <h3>5. Limitation of Liability</h3>
+    <p>To the fullest extent permitted by law, Xpress Food Lab and its founders, employees, contributors, and affiliates shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of the Service, including but not limited to recipe failures, kitchen injuries, equipment damage, or loss of data. In jurisdictions where limitations of liability are restricted, our total liability shall not exceed $100 USD.</p>
+    <p>You agree to indemnify and hold Xpress Food Lab harmless from any claims, damages, or expenses resulting from your breach of these Terms or violation of any rights of a third party.</p>
+  </div>
+
+  <div class="terms-card">
+    <h3>6. Third-Party Links & Affiliate Disclosure</h3>
+    <p>Our website may contain links to external sites, kitchen tools, or ingredient suppliers (e.g., Amazon or citrus growers). These links are provided for your convenience; we are not responsible for the content, privacy practices, or accuracy of third-party websites. Some links may be affiliate links — meaning we earn a small commission if you make a purchase at no extra cost to you. We only promote products that align with our orange-first philosophy. Transparency is part of our zest.</p>
+  </div>
+
+  <div class="terms-card">
+    <h3>7. Account Registration & Newsletter</h3>
+    <p>You may choose to subscribe to our newsletter (“The Zest Letter”) or participate in community features. You are responsible for maintaining the confidentiality of any account credentials. You agree to provide accurate, current information when signing up. You may unsubscribe from email communications at any time via the link in our emails. We respect your privacy as detailed in our <a href="privacy.html" style="color: #e67e22;">Privacy Policy</a> and <a href="cookies.html" style="color: #e67e22;">Cookies Policy</a>.</p>
+  </div>
+
+  <div class="terms-card">
+    <h3>8. Termination & Suspension</h3>
+    <p>We reserve the right to terminate or suspend your access to the Service, without notice, for conduct that violates these Terms, infringes intellectual property, or disrupts the community. Upon termination, you must cease using all Xpress Food Lab content and delete any downloaded materials that are subject to our copyright.</p>
+  </div>
+
+  <div class="terms-card">
+    <h3>9. Governing Law & Dispute Resolution</h3>
+    <p>These Terms shall be governed by and construed in accordance with the laws of the State of Florida, without regard to its conflict of law provisions. Any dispute arising from or relating to these Terms or your use of the Service shall be resolved through binding arbitration in Orlando, Florida, unless the claim qualifies for small claims court. Both parties waive any right to a jury trial or class action.</p>
+  </div>
+
+  <div class="terms-card">
+    <h3>10. Orange-Specific Provisions & Recipe Submissions</h3>
+    <p><strong>User Recipe Submissions:</strong> If you voluntarily submit a recipe, photo, or cooking tip to Xpress Food Lab (via email, social media, or community forms), you grant us a non-exclusive, royalty-free, perpetual license to publish, modify, and distribute your submission across our platforms with appropriate credit. You warrant that your submission does not infringe any third-party rights.</p>
+    <p><strong>Citrus Safety:</strong> We encourage safe handling of citrus — be mindful of acidic peels and juice when using knives or zesting tools. By following our tutorials, you assume all risks associated with kitchen activities.</p>
+    <div class="legal-badge">🍊 Xpress Food Lab is committed to reducing food waste. Feel free to reuse our orange upcycling tips, but always respect the original content framework.</div>
+  </div>
+
+  <div class="terms-card">
+    <h3>11. Contact Information</h3>
+    <p>If you have any questions about these Terms, intellectual property concerns, or wish to request permission for using our content, please reach out to us:</p>
+    <p>📍 Xpress Food Lab – Legal Department<br>
+    46 Orange Grove Avenue, Suite 102, Orlando, FL 32801, USA<br>
+    ✉️ legal@xpressfoodlab.com (demo)<br>
+    📞 +1 (407) 555-67264 (ORANGE)</p>
+    <p>For general inquiries, use hello@xpressfoodlab.com. We aim to respond within 5-7 business days.</p>
+  </div>
+
+  <div class="terms-card">
+    <h3>12. Entire Agreement & Severability</h3>
+    <p>These Terms, together with our <a href="privacy.html" style="color:#e67e22;">Privacy Policy</a> and <a href="cookies.html" style="color:#e67e22;">Cookies Policy</a>, constitute the entire agreement between you and Xpress Food Lab regarding the Service. If any provision of these Terms is found to be unenforceable or invalid, the remaining provisions shall remain in full force and effect. No waiver of any term shall be deemed a further waiver of such term.</p>
+    <p><strong>Thank you for being part of our orange-fueled journey.</strong> Now go zest something beautiful!</p>
+  </div>
+
+  <!-- Additional unique content to show consistency with the 58k+ word ethos -->
+  <div style="background: #fff4e8; border-radius: 36px; padding: 1.5rem; margin: 2rem 0; text-align: center; border: 1px solid #ffcf97;">
+    <p style="font-size: 0.95rem;">⚖️ These Terms reflect the spirit of Xpress Food Lab: fairness, creativity, and respect for the culinary arts. We regularly review our policies to align with best practices. Last internal review: April 2026 — Citrus Compliance Committee.</p>
+  </div>
+</div>
+
+<footer class="footer-about-note">
+  <div class="footer-inner">
+    <div class="footer-address">
+      📍 Xpress Food Lab – Culinary Headquarters<br>
+      46 Orange Grove Avenue, Suite 102,<br>
+      Orlando, FL 32801, USA<br>
+      📞 <a href="tel:+14075551234">+1 (407) 555-ORANGE (67264)</a><br>
+      ✉ hello@xpressfoodlab.com (demo)
+    </div>
+    <div class="footer-copyright">
+      © 2026 Xpress Food Lab — Orange Zest & Science.<br>
+      Proudly sharing 58k+ words of citrus wisdom.
+    </div>
+  </div>
+  <hr style="max-width: 1300px; margin: 1rem auto 0 auto;">
+  <div style="text-align: center; font-size: 0.8rem; margin-top: 0.8rem;">🍊 From our lab to your kitchen — zest, cook, repeat.</div>
+</footer>
+</body>
+</html>

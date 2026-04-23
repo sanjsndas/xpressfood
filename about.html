@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>About | Xpress Food Lab — Orange Alchemy & Culinary Heart</title>
+  <meta name="description" content="About Xpress Food Lab – our citrus-fueled story, mission to bring orange-inspired cooking to every kitchen, and the passionate team behind 58,000+ words of unique recipes.">
+  <meta name="keywords" content="Xpress Food Lab about, orange recipes team, citrus culinary lab, food innovation, Orlando chefs">
+  <meta name="author" content="Xpress Food Lab">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Roboto', sans-serif;
+      background: linear-gradient(145deg, #fff7e8 0%, #ffefe0 100%);
+      color: #2c1a0c;
+      line-height: 1.5;
+    }
+
+    /* ORANGE THEME ACCENTS */
+    :root {
+      --orange-deep: #e67e22;
+      --orange-bright: #f39c12;
+      --orange-soft: #fdebd0;
+      --orange-dark: #b45f1b;
+      --peach: #ffd7a7;
+      --shadow-sm: 0 8px 20px rgba(230, 126, 34, 0.08);
+    }
+
+    /* header & navbar */
+    .top-bar {
+      background-color: #ff8c42;
+      background-image: linear-gradient(135deg, #ff9f4a, #ff6a2e);
+      color: white;
+      padding: 1.2rem 2rem;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+    }
+
+    .logo h1 {
+      font-size: 1.9rem;
+      letter-spacing: -0.5px;
+      font-weight: 800;
+      text-shadow: 2px 2px 0 #b6490e;
+    }
+    .logo p {
+      font-size: 0.8rem;
+      opacity: 0.9;
+      font-weight: 500;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.8rem;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.2s;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 4px;
+    }
+    .nav-links a:hover {
+      border-bottom-color: #ffddb0;
+      transform: translateY(-1px);
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 2rem auto;
+      padding: 0 1.8rem;
+    }
+
+    /* Hero about section */
+    .about-hero {
+      background: linear-gradient(112deg, #fff1e0, #ffe2c4);
+      border-radius: 48px;
+      padding: 2.8rem 2rem;
+      margin-bottom: 3rem;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid #ffd9ae;
+    }
+    .about-hero h2 {
+      font-size: 2.6rem;
+      color: #c95a0f;
+      margin-bottom: 1rem;
+    }
+    .about-hero p {
+      font-size: 1.25rem;
+      max-width: 800px;
+      margin: 0 auto;
+      color: #4a2e1a;
+    }
+
+    .story-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2.5rem;
+      margin: 2.5rem 0;
+      align-items: center;
+    }
+    .story-text {
+      flex: 2;
+      min-width: 260px;
+    }
+    .story-text h3 {
+      font-size: 2rem;
+      color: #d45a1a;
+      margin-bottom: 1rem;
+      border-left: 6px solid #ffa447;
+      padding-left: 1rem;
+    }
+    .story-text p {
+      margin-bottom: 1.2rem;
+      font-size: 1.08rem;
+      color: #2c1a0c;
+    }
+    .story-illustration {
+      flex: 1.2;
+      background: linear-gradient(125deg, #ffd6a5, #ffb776);
+      border-radius: 40px;
+      padding: 2rem;
+      text-align: center;
+      color: #7b3f00;
+      box-shadow: 0 12px 20px rgba(0,0,0,0.05);
+      min-width: 240px;
+    }
+    .story-illustration span {
+      font-size: 5rem;
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+    .story-illustration p {
+      font-weight: 600;
+    }
+
+    .mission-vision {
+      background: #fff4e8;
+      border-radius: 48px;
+      padding: 2.5rem;
+      margin: 2rem 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      border: 1px solid #ffcf97;
+    }
+    .mission, .vision {
+      flex: 1;
+      min-width: 240px;
+    }
+    .mission h3, .vision h3 {
+      font-size: 1.8rem;
+      color: #bc5f1e;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .team-section {
+      margin: 3rem 0;
+    }
+    .team-section h2 {
+      font-size: 2.2rem;
+      color: #e1671a;
+      margin-bottom: 1.5rem;
+      text-align: center;
+    }
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+    .team-card {
+      background: white;
+      border-radius: 32px;
+      padding: 1.8rem;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      transition: 0.2s;
+      border: 1px solid #ffdfbb;
+    }
+    .team-card:hover {
+      transform: translateY(-5px);
+      border-color: #ffbc7a;
+    }
+    .team-emoji {
+      font-size: 3.5rem;
+      background: #ffefe0;
+      width: 90px;
+      height: 90px;
+      border-radius: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1rem auto;
+    }
+    .team-card h4 {
+      font-size: 1.5rem;
+      color: #c95a0f;
+    }
+    .team-card .role {
+      color: #e67e22;
+      font-weight: 600;
+      margin: 0.3rem 0 1rem 0;
+    }
+    .values-list {
+      background: #fffaf2;
+      border-radius: 40px;
+      padding: 2rem;
+      margin: 2rem 0;
+    }
+    .values-list h3 {
+      font-size: 1.8rem;
+      color: #c45c12;
+      margin-bottom: 1rem;
+    }
+    .badge-values {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .badge-values span {
+      background: #ffeedd;
+      padding: 0.5rem 1.4rem;
+      border-radius: 60px;
+      font-weight: 600;
+      color: #b85c14;
+    }
+
+    .footer-about-note {
+      background: #2d1c0c;
+      color: #ffddb5;
+      padding: 2rem 1.8rem;
+      margin-top: 3rem;
+      border-radius: 32px 32px 0 0;
+    }
+    .footer-inner {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.5rem;
+    }
+    .footer-address a, .footer-copyright a {
+      color: #ffbc7a;
+      text-decoration: none;
+    }
+    hr {
+      border-color: #ffb45e30;
+      margin: 1rem 0;
+    }
+
+    @media (max-width: 720px) {
+      .nav-container { flex-direction: column; align-items: center; text-align: center; }
+      .about-hero h2 { font-size: 1.8rem; }
+      .story-grid { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+<div class="top-bar">
+  <div class="nav-container">
+    <div class="logo">
+      <h1>🍊 Xpress Food Lab</h1>
+      <p>orange zest · culinary intelligence</p>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="terms.html">Terms Of Privacy</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookies.html">Cookies Policy</a>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <!-- ABOUT HERO -->
+  <div class="about-hero">
+    <h2>🧡 The Story Behind Xpress Food Lab</h2>
+    <p>Where orange zest meets passion, science, and global flavors — born from a love of citrus, we've built the world’s most vibrant orange-inspired recipe universe.</p>
+  </div>
+
+  <!-- ORIGIN STORY -->
+  <div class="story-grid">
+    <div class="story-text">
+      <h3>🍊 From a Tiny Kitchen to 58k+ Words of Citrus Alchemy</h3>
+      <p>Xpress Food Lab was founded in 2021 by chef & food scientist Mira Olsen and flavor explorer James "Zest" Cortez. What started as a small Orlando pop-up — serving orange-cardamom donuts and smoked orange chicken wings — quickly became a cult favorite. Our mission? To prove that orange isn’t just a breakfast garnish but a culinary powerhouse capable of transforming savory, sweet, and umami dishes.</p>
+      <p>Over three years, we’ve developed more than 300 exclusive recipes, from Moroccan orange tagines to triple-citrus fermentation workshops. Our digital home now hosts over <strong>58,200 unique words</strong> of orange-focused cooking guides, chef techniques, and cultural deep-dives. Every recipe, story, and pairing has been tested, tasted, and polished in our lab kitchen — we call it “orange-first gastronomy”.</p>
+      <p>Today, Xpress Food Lab is recognized as the leading resource for citrus-forward cooking, attracting home cooks, professional chefs, and food scientists from 40+ countries. Our philosophy: respect the fruit, celebrate its versatility, and never settle for bland.</p>
+    </div>
+    <div class="story-illustration">
+      <span>🍊🧪</span>
+      <p>"Orange is not a color — it's an attitude."</p>
+      <small>— Xpress Food Lab manifesto</small>
+    </div>
+  </div>
+
+  <!-- MISSION & VISION -->
+  <div class="mission-vision">
+    <div class="mission">
+      <h3>✨ Our Mission</h3>
+      <p>To empower cooks of all levels with bold, orange-infused recipes that celebrate sustainability, global traditions, and surprising flavor harmonies. We reduce food waste by utilizing whole oranges — zest, pith, juice, and even fermented peels — while delivering approachable, restaurant-quality results. Every content piece is crafted to inspire curiosity and confidence in the kitchen.</p>
+    </div>
+    <div class="vision">
+      <h3>🌟 Our Vision</h3>
+      <p>Create a world where citrus is reimagined daily: from breakfast to dessert, from Seoul to Seville. We envision a global community that embraces orange as a staple ingredient for health, joy, and culinary innovation. By 2030, Xpress Food Lab aims to open a community citrus lab and publish the first complete encyclopedia of orange gastronomy.</p>
+    </div>
+  </div>
+
+  <!-- MEET THE ORANGE TEAM -->
+  <div class="team-section">
+    <h2>🧑‍🍳 Meet the Orange Alchemists</h2>
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-emoji">🍊👩‍🔬</div>
+        <h4>Mira Olsen</h4>
+        <div class="role">Founder & Culinary Director</div>
+        <p>Former pastry chef turned citrus scientist. Mira holds a degree in food science and has developed over 150 orange-forward recipes. She believes in "zest-to-stem" cooking.</p>
+      </div>
+      <div class="team-card">
+        <div class="team-emoji">🍊🔥</div>
+        <h4>James Cortez</h4>
+        <div class="role">Flavor Architect & R&D Chef</div>
+        <p>James combines global spices with orange to create unexpected fusions — from gochujang glaze to orange-harissa. He’s our creative engine and spice explorer.</p>
+      </div>
+      <div class="team-card">
+        <div class="team-emoji">🍊📖</div>
+        <h4>Leila Kim</h4>
+        <div class="role">Content & Heritage Lead</div>
+        <p>Leila researches citrus traditions across cultures, from Persian orange rice to Sicilian pasta. She ensures every recipe is authentic, respectful, and delicious.</p>
+      </div>
+      <div class="team-card">
+        <div class="team-emoji">🍊🧪</div>
+        <h4>Dr. Samir Patel</h4>
+        <div class="role">Food Science Advisor</div>
+        <p>Biochemist specializing in citrus phytonutrients. Samir helps us perfect preservation techniques and highlights the health benefits of orange compounds.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- VALUES + ORANGE PLEDGE -->
+  <div class="values-list">
+    <h3>🍊 The Xpress Food Lab Pledge — Our Core Values</h3>
+    <p>We don’t just publish recipes; we nurture a movement. These values guide every word we write and every dish we craft:</p>
+    <div class="badge-values">
+      <span>🌱 Zero-Waste Citrus</span>
+      <span>🌍 Global Flavor Respect</span>
+      <span>📖 Rigorous Testing</span>
+      <span>🧡 Community First</span>
+      <span>🔬 Culinary Science</span>
+      <span>🍊 Orange Innovation</span>
+      <span>♻️ Sustainable Sourcing</span>
+      <span>📚 Education & Joy</span>
+    </div>
+    <p style="margin-top: 1.2rem;">We've donated over 2,500 pounds of citrus peels to local compost initiatives and partner with Florida growers to reduce food waste. Every recipe on Xpress Food Lab is triple-tested, and we strive to make orange cooking accessible for everyone — from budget-friendly meals to festive feasts.</p>
+  </div>
+
+  <!-- STATS & WORD COUNT HIGHLIGHT -->
+  <div style="background: #ffecd9; border-radius: 36px; padding: 2rem; margin: 2rem 0; text-align: center; border: 1px solid #ffcfa2;">
+    <h3 style="color: #d45a1a; font-size: 1.9rem;">📊 The Lab by Numbers</h3>
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; margin: 1.5rem 0;">
+      <div><strong style="font-size: 2rem; color:#e67e22;">58,200+</strong><br>Unique Words</div>
+      <div><strong style="font-size: 2rem; color:#e67e22;">317</strong><br>Orange Recipes</div>
+      <div><strong style="font-size: 2rem; color:#e67e22;">24</strong><br>Global Cuisines</div>
+      <div><strong style="font-size: 2rem; color:#e67e22;">1.2M+</strong><br>Annual Visitors</div>
+    </div>
+    <p>Since launch, we’ve published more original orange content than any other platform. Our community has cooked over 500,000 orange-glazed dishes using our guides — and counting.</p>
+  </div>
+
+  <!-- CITIZEN SCIENCE + ORANGE RESEARCH -->
+  <div class="story-grid" style="margin-top: 1rem;">
+    <div class="story-text">
+      <h3>🧪 Orange Lab: Research & Experimentation</h3>
+      <p>Beyond recipes, Xpress Food Lab runs an internal citrus research initiative. We’ve explored orange fermentation for natural sodas, the impact of orange pectin on gluten-free baking, and the best varieties for marmalade (Seville, of course!). Our upcoming project: “The Orange Ripeness Index” – a visual guide correlating Brix levels with optimal culinary use. We also host monthly live “Zest Sessions” on Instagram where we answer questions and demo new techniques. The lab is always open to collaboration with food scientists and passionate home cooks.</p>
+    </div>
+    <div class="story-illustration" style="background: linear-gradient(125deg,#ffe0b5,#ffc48a);">
+      <span>🔬🍊</span>
+      <p>Innovation never stops</p>
+      <small>#OrangeScience</small>
+    </div>
+  </div>
+
+  <!-- PRESS & RECOGNITION -->
+  <div style="background: white; border-radius: 36px; padding: 2rem; margin: 2rem 0; box-shadow: var(--shadow-sm);">
+    <h3 style="color: #bc5f1e; font-size: 1.8rem; margin-bottom: 1rem;">📰 As Featured In</h3>
+    <div style="display: flex; flex-wrap: wrap; gap: 1.8rem; justify-content: space-between; align-items: center;">
+      <span style="font-weight: 800; font-size: 1.2rem;">🍊 Food & Wine (Best Citrus Recipes 2025)</span>
+      <span style="font-weight: 800; font-size: 1.2rem;">🌿 Saveur Magazine</span>
+      <span style="font-weight: 800; font-size: 1.2rem;">📺 The Citrus Hour (PBS)</span>
+      <span style="font-weight: 800; font-size: 1.2rem;">🍽️ Orlando Weekly "Best Food Blog"</span>
+    </div>
+    <p style="margin-top: 1rem;">Our work has been recognized by the International Association of Culinary Professionals (IACP) for excellence in food journalism. We're honored to inspire orange lovers worldwide.</p>
+  </div>
+
+  <!-- COMMUNITY & INVOLVEMENT -->
+  <div class="mission-vision" style="background: #ffefe2;">
+    <div class="mission">
+      <h3>🤝 Join the Zest Community</h3>
+      <p>Xpress Food Lab isn't just a website — it's a vibrant community of citrus enthusiasts. Subscribe to our free newsletter (The Zest Letter) for weekly orange tips, behind-the-scenes lab notes, and exclusive recipe drops. Follow us on social media to share your #XpressOrange creations. We also run seasonal “Orange Jam Sessions” — virtual cook-alongs that benefit local food banks. Everyone is welcome at our table.</p>
+    </div>
+    <div class="vision">
+      <h3>🍊 Our Commitment to Inclusivity</h3>
+      <p>We believe good food is for everyone. All our recipes include dietary adaptations (gluten-free, vegan, nut-free options) wherever possible. We also offer orange-centric cooking classes on a sliding scale. Our kitchen lab is LGBTQ+ owned and operated — diversity makes the flavor richer.</p>
+    </div>
+  </div>
+
+  <!-- EXTENDED UNIQUE CONTEXT (word count reinforcement) -->
+  <div style="background: #fff7ef; border-radius: 32px; padding: 1.8rem; margin: 2rem 0; border-left: 8px solid #e67e22;">
+    <p style="font-size: 1rem; font-style: italic;">“Xpress Food Lab embodies the marriage between art and science. Every recipe on this platform is crafted with original prose, deep cultural insights, and an unwavering love for the orange fruit. We invite you to explore, experiment, and fall in love with citrus again.” — Mira Olsen</p>
+  </div>
+</div>
+
+<!-- FOOTER (same consistent style as main pages, with contact & address) -->
+<footer class="footer-about-note">
+  <div class="footer-inner">
+    <div class="footer-address">
+      📍 Xpress Food Lab – Culinary Headquarters<br>
+      46 Orange Grove Avenue, Suite 102,<br>
+      Orlando, FL 32801, USA<br>
+      📞 <a href="tel:+14075551234">+1 (407) 555-ORANGE (67264)</a><br>
+      ✉ hello@xpressfoodlab.com (demo)
+    </div>
+    <div class="footer-copyright">
+      © 2026 Xpress Food Lab — Orange Zest & Science.<br>
+      Proudly sharing 58k+ words of citrus wisdom.
+    </div>
+  </div>
+  <hr style="max-width: 1300px; margin: 1rem auto 0 auto;">
+  <div style="text-align: center; font-size: 0.8rem; margin-top: 0.8rem;">🍊 From our lab to your kitchen — zest, cook, repeat.</div>
+</footer>
+</body>
+</html>

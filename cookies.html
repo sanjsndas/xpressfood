@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Cookies Policy | Xpress Food Lab – Fresh Citrus Data & Digital Zest</title>
+  <meta name="description" content="Xpress Food Lab cookies policy explains how we use minimal, privacy-first cookies to enhance your orange-flavored experience. Manage your preferences with clarity.">
+  <meta name="keywords" content="cookies policy, Xpress Food Lab, cookie consent, GDPR cookies, citrus web, privacy first cookies, orange kitchen digital">
+  <meta name="author" content="Xpress Food Lab">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Roboto', sans-serif;
+      background: linear-gradient(145deg, #fff7e8 0%, #ffefe0 100%);
+      color: #2c1a0c;
+      line-height: 1.5;
+    }
+
+    :root {
+      --orange-deep: #e67e22;
+      --orange-bright: #f39c12;
+      --orange-soft: #fdebd0;
+      --orange-dark: #b45f1b;
+      --peach: #ffd7a7;
+      --shadow-sm: 0 8px 20px rgba(230, 126, 34, 0.08);
+    }
+
+    .top-bar {
+      background-color: #ff8c42;
+      background-image: linear-gradient(135deg, #ff9f4a, #ff6a2e);
+      color: white;
+      padding: 1.2rem 2rem;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+    }
+
+    .logo h1 {
+      font-size: 1.9rem;
+      letter-spacing: -0.5px;
+      font-weight: 800;
+      text-shadow: 2px 2px 0 #b6490e;
+    }
+    .logo p {
+      font-size: 0.8rem;
+      opacity: 0.9;
+      font-weight: 500;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.8rem;
+      flex-wrap: wrap;
+      list-style: none;
+    }
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.2s;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 4px;
+    }
+    .nav-links a:hover {
+      border-bottom-color: #ffddb0;
+      transform: translateY(-1px);
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 2rem auto;
+      padding: 0 1.8rem;
+    }
+
+    /* hero section */
+    .cookie-hero {
+      background: linear-gradient(112deg, #fff1e0, #ffe2c4);
+      border-radius: 48px;
+      padding: 2.2rem 2rem;
+      margin-bottom: 2rem;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid #ffd9ae;
+    }
+    .cookie-hero h2 {
+      font-size: 2.5rem;
+      color: #c95a0f;
+      margin-bottom: 0.75rem;
+    }
+    .cookie-hero p {
+      font-size: 1.1rem;
+      max-width: 800px;
+      margin: 0 auto;
+      color: #4a2e1a;
+    }
+
+    /* main content card */
+    .cookie-card {
+      background: white;
+      border-radius: 40px;
+      padding: 2.5rem;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid #ffe0bb;
+      margin-bottom: 2rem;
+    }
+
+    .cookie-card h3 {
+      font-size: 1.8rem;
+      color: #d45a1a;
+      margin: 1.5rem 0 1rem 0;
+      border-left: 5px solid #ffa447;
+      padding-left: 1rem;
+    }
+    .cookie-card h3:first-of-type {
+      margin-top: 0;
+    }
+    .cookie-card h4 {
+      font-size: 1.3rem;
+      color: #b45f1b;
+      margin: 1.2rem 0 0.5rem;
+    }
+    .cookie-card p {
+      margin-bottom: 1rem;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+    .cookie-card ul, .cookie-card ol {
+      margin: 0.8rem 0 1.2rem 1.8rem;
+    }
+    .cookie-card li {
+      margin-bottom: 0.5rem;
+    }
+    .badge-cookie {
+      background: #fff3e8;
+      display: inline-block;
+      padding: 0.2rem 1rem;
+      border-radius: 60px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #e67e22;
+      margin-right: 0.5rem;
+    }
+    .effective-date {
+      background: #ffefdd;
+      padding: 0.8rem 1.2rem;
+      border-radius: 28px;
+      display: inline-block;
+      margin-bottom: 1.5rem;
+      font-weight: 500;
+    }
+    hr.divider-light {
+      margin: 1.5rem 0;
+      border: 0;
+      height: 2px;
+      background: linear-gradient(90deg, #ffd7a7, #ffb86b, #ffd7a7);
+    }
+    .cookie-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fffaf3;
+      border-radius: 28px;
+      overflow: hidden;
+      margin: 1.2rem 0 1.8rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    }
+    .cookie-table th, .cookie-table td {
+      border: 1px solid #ffdec2;
+      padding: 0.9rem 1rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    .cookie-table th {
+      background-color: #ffefdd;
+      color: #b9530e;
+      font-weight: 700;
+      width: 22%;
+    }
+    .pref-button {
+      background: #ffedd7;
+      border: 1px solid #e67e22;
+      padding: 0.6rem 1.8rem;
+      border-radius: 60px;
+      font-weight: bold;
+      color: #d45a1a;
+      cursor: pointer;
+      transition: 0.2s;
+      font-family: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .pref-button:hover {
+      background: #e67e22;
+      color: white;
+      border-color: #e67e22;
+    }
+    .consent-banner-demo {
+      background: #fff7ed;
+      border-radius: 32px;
+      border-left: 6px solid #f39c12;
+      padding: 1.2rem 1.5rem;
+      margin: 2rem 0 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    .btn-consent {
+      background: #e67e22;
+      border: none;
+      padding: 0.6rem 1.5rem;
+      border-radius: 40px;
+      font-weight: bold;
+      color: white;
+      cursor: pointer;
+      transition: 0.15s;
+      font-family: inherit;
+    }
+    .btn-consent-outline {
+      background: transparent;
+      border: 2px solid #e67e22;
+      padding: 0.5rem 1.4rem;
+      border-radius: 40px;
+      font-weight: bold;
+      color: #e67e22;
+      cursor: pointer;
+      transition: 0.15s;
+      margin-left: 0.5rem;
+    }
+    .btn-consent-outline:hover {
+      background: #e67e22;
+      color: white;
+    }
+    .btn-consent:hover {
+      background: #c95a0f;
+    }
+    .contact-privacy-link {
+      background: #fff4ea;
+      border-radius: 32px;
+      padding: 1.5rem;
+      text-align: center;
+      margin-top: 1.5rem;
+      border: 1px solid #ffcf97;
+    }
+    .btn-outline-orange {
+      display: inline-block;
+      background: transparent;
+      border: 2px solid #e67e22;
+      padding: 0.7rem 1.8rem;
+      border-radius: 60px;
+      text-decoration: none;
+      font-weight: bold;
+      color: #d45a1a;
+      transition: 0.2s;
+      margin-top: 0.8rem;
+    }
+    .btn-outline-orange:hover {
+      background: #e67e22;
+      color: white;
+    }
+    footer {
+      background: #2d1c0c;
+      color: #ffddb5;
+      padding: 2.2rem 1.8rem;
+      margin-top: 3rem;
+      border-radius: 32px 32px 0 0;
+    }
+    .footer-inner {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.5rem;
+    }
+    .footer-address, .footer-copyright {
+      font-size: 0.95rem;
+    }
+    .footer-address a {
+      color: #ffbc7a;
+      text-decoration: none;
+    }
+    hr {
+      border-color: #ffb45e30;
+      margin: 1rem 0;
+    }
+    @media (max-width: 880px) {
+      .nav-container { flex-direction: column; align-items: center; text-align: center; }
+      .cookie-hero h2 { font-size: 1.9rem; }
+      .cookie-card { padding: 1.5rem; }
+      .cookie-table th, .cookie-table td { display: block; width: 100%; }
+      .cookie-table th { background-color: #ffe7d4; }
+    }
+  </style>
+</head>
+<body>
+<div class="top-bar">
+  <div class="nav-container">
+    <div class="logo">
+      <h1>🍊 Xpress Food Lab</h1>
+      <p>orange zest · culinary intelligence</p>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="terms.html">Terms Of Privacy</a></li>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="cookies.html">Cookies Policy</a></li>
+    </ul>
+  </div>
+</div>
+
+<div class="container">
+  <div class="cookie-hero">
+    <h2>🍪 Citrus Cookie Manifesto — Small Bites, Big Transparency</h2>
+    <p>Just like a perfect orange shortbread, our cookies are light, purposeful, and never overbearing. At Xpress Food Lab, we use minimal cookies to enhance your browsing experience, remember your preferences, and keep our digital kitchen running smoothly. No third-party tracking crumbles — only ethical digital zest.</p>
+  </div>
+
+  <div class="cookie-card">
+    <div class="effective-date">
+      🍊 Cookie Policy version: 1.2 | Last updated: April 22, 2026
+    </div>
+    <p>This Cookies Policy explains what cookies are, how we use them on <strong>xpressfoodlab.com</strong> (the "Site"), and your choices regarding cookie management. By continuing to browse our orange-infused content, you agree to our use of cookies as described, except if you have configured your browser to reject them or used our preference controls.</p>
+
+    <h3>1. What Are Cookies? 🍪🧡</h3>
+    <p>Cookies are small text files stored on your device (computer, tablet, or mobile) when you visit websites. They help websites remember your actions and preferences (like language, font size, or theme) over a period of time, so you don’t have to re-enter them each time you return. At Xpress Food Lab, we treat cookies like seasoning — just the right amount, never intrusive.</p>
+
+    <h3>2. Types of Cookies We Use (Only the Essential & Functional Zest)</h3>
+    <p>We operate a privacy-first philosophy. We do NOT use advertising cookies, cross-site tracking, or any analytics that sell your data. Below is the full list of cookies you may encounter on our citrus platform:</p>
+    
+    <table class="cookie-table">
+      <thead>
+        <tr><th>Cookie Name</th><th>Purpose</th><th>Duration</th><th>Category</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>xfl_session</td><td>Maintains your session while navigating between pages; remembers if you have submitted a contact form to avoid duplicate prompts.</td><td>Session</td><td>Strictly Necessary</td></tr>
+        <tr><td>xfl_preferences</td><td>Stores your cookie consent choice (accept/decline) and display settings (e.g., preferred citrus theme).</td><td>6 months</td><td>Functional</td></tr>
+        <tr><td>xfl_analytics_anon</td><td>Privacy-first, aggregated usage counter (no personal identifiers). Helps us understand which recipes are most popular — without tracking individuals.</td><td>30 days</td><td>Performance (anonymous)</td></tr>
+        <tr><td>orange_visitor_id</td><td>Randomly generated identifier to count unique visitors without storing IP addresses; purely for internal zest metrics.</td><td>1 year</td><td>Functional / Analytics</td></tr>
+      </tbody>
+    </table>
+    <p><span class="badge-cookie">🍊 No tracking cookies</span> <span class="badge-cookie">🔒 No third-party marketing</span> We never integrate Facebook pixels, Google Ads, or any external profiling.</p>
+
+    <h3>3. How to Manage or Disable Cookies (Your Digital Rights)</h3>
+    <p>You have full control over our cookies. You can accept, reject, or delete cookies at any time. Here's how:</p>
+    <ul>
+      <li><strong>Cookie Preference Tool:</strong> Use the interactive panel below to set your cookie preferences immediately (consent management).</li>
+      <li><strong>Browser Settings:</strong> Most web browsers allow you to control cookies via their settings. You can block all cookies, delete existing ones, or set alerts before cookies are stored. Check your browser’s "Help" section (Chrome, Firefox, Safari, Edge, etc.).</li>
+      <li><strong>Opt-out of anonymous analytics:</strong> Even our anonymized performance cookie can be disabled via the preference button — we respect every choice.</li>
+    </ul>
+    <p>Please note: disabling strictly necessary cookies may affect site functionality (e.g., form submissions or session continuity). However, our core recipe content remains accessible.</p>
+
+    <h3>4. Cookie Consent & Our Transparent Approach 🍊</h3>
+    <p>When you first visit Xpress Food Lab, you see a simple cookie consent notice. By clicking “Accept All Essential & Functional” or continuing to browse, you agree to our use of cookies as described. You can change your mind at any time via the “🍪 Cookie Preferences” button below. We also respect Do Not Track (DNT) signals: if your browser sends a DNT header, we will automatically limit cookies to strictly necessary ones only.</p>
+
+    <div id="cookie-control-panel" class="consent-banner-demo">
+      <div>
+        <span style="font-size: 1.4rem;">🍪🍊</span>
+        <strong style="margin-left: 8px;">Your cookie preferences matter.</strong>
+        <p style="margin: 6px 0 0; font-size: 0.9rem;">Choose which cookies you want to allow. Essential ones keep the site working; functional & analytics enhance your experience without privacy trade-offs.</p>
+      </div>
+      <div>
+        <button id="acceptEssentialBtn" class="btn-consent" style="background:#b45f1b;">✅ Essential Only</button>
+        <button id="acceptAllBtn" class="btn-consent">🍊 Accept All (Recommended)</button>
+        <button id="openPrefBtn" class="btn-consent-outline">⚙️ Advanced Preferences</button>
+      </div>
+    </div>
+
+    <!-- advanced preference modal / inline panel (simple inline) -->
+    <div id="advancedPrefPanel" style="display: none; background: #fff9ef; border-radius: 32px; padding: 1.2rem 1.8rem; margin: 0.8rem 0 1.5rem; border: 1px solid #ffcf97;">
+      <h4 style="margin-top: 0;">🍊 Granular Cookie Settings</h4>
+      <div style="margin: 0.8rem 0;">
+        <label style="display: block; margin-bottom: 0.8rem;">
+          <input type="checkbox" id="cbNecessary" disabled checked> <strong>Strictly Necessary Cookies</strong> (always active) – session and security.
+        </label>
+        <label style="display: block; margin-bottom: 0.8rem;">
+          <input type="checkbox" id="cbFunctional"> <strong>Functional & Preference Cookies</strong> – remember your choices, theme, consent.
+        </label>
+        <label style="display: block; margin-bottom: 0.8rem;">
+          <input type="checkbox" id="cbAnalytics"> <strong>Anonymous Performance Cookies</strong> – aggregated usage statistics (no personal data).
+        </label>
+        <button id="savePrefBtn" class="pref-button">💾 Save Preferences</button>
+        <button id="closePrefPanel" class="pref-button" style="background:transparent;">Cancel</button>
+      </div>
+      <p style="font-size: 0.8rem; margin-top: 6px;">Changes will be saved via a persistent cookie. You can update anytime.</p>
+    </div>
+
+    <h3>5. Third-Party Embedded Content (No Hidden Cookies)</h3>
+    <p>Our site may occasionally embed recipe videos from platforms like YouTube or Vimeo using privacy-enhanced modes (where available). However, we do NOT load any external advertising networks or tracking scripts. Embedded content may set its own cookies only if you choose to interact with the video (e.g., play button). We encourage you to review third-party privacy policies, but we minimize such embeds to protect your digital zest.</p>
+
+    <h3>6. Updates to This Cookies Policy</h3>
+    <p>We may update this Cookies Policy to reflect changes in technology, regulations, or our internal data practices. The "Last updated" date at the top indicates the latest revision. Significant changes will be communicated via a notice on our website. Your continued use after changes implies acceptance of the revised policy.</p>
+
+    <h3>7. More About Your Privacy & Legal Compliance</h3>
+    <p>Our cookies align with GDPR (EU), ePrivacy Directive, CCPA, and other global frameworks. We never use cookies for cross-site tracking, profiling, or unsolicited marketing. For any request regarding your personal data processed through cookies (e.g., withdrawing consent), contact our Data Zest Officer: <a href="mailto:privacy@xpressfoodlab.com" style="color:#e67e22;">privacy@xpressfoodlab.com</a>. You can also refer to our comprehensive <a href="privacy.html" style="color:#e67e22;">Privacy Policy</a> for broader data handling.</p>
+
+    <hr class="divider-light">
+
+    <div class="contact-privacy-link">
+      <span style="font-size: 2rem;">🍊🔒🍪</span>
+      <p><strong>Baked with transparency & ethical code.</strong> If you have any questions about our cookie use or digital privacy, feel free to reach out.</p>
+      <a href="contact.html" class="btn-outline-orange">📬 Ask the Cookie Team</a>
+    </div>
+  </div>
+
+  <!-- complementary infobox -->
+  <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; margin-bottom: 1rem;">
+    <div style="background: #fff3e6; border-radius: 28px; padding: 1rem 1.5rem; flex:1;">
+      <div style="font-weight:800; color:#c95a0f;">🧾 First-Party Only Policy</div>
+      <p style="font-size:0.9rem;">Every cookie set by xpressfoodlab.com originates from our own domain. No third-party tracking, no cross-domain fingerprinting — just citrus clarity.</p>
+    </div>
+    <div style="background: #fff3e6; border-radius: 28px; padding: 1rem 1.5rem; flex:1;">
+      <div style="font-weight:800; color:#c95a0f;">⚖️ Your Control Matters</div>
+      <p style="font-size:0.9rem;">You can clear cookies at any time through browser settings. Our preference panel will remember your choice for a hassle-free experience.</p>
+    </div>
+  </div>
+
+  <div style="background: #ffffffdd; border-radius: 28px; padding: 1rem 1.5rem; text-align: center; border: 1px solid #ffcf97; margin-bottom: 0.5rem;">
+    <p>📖 Want to understand our full data commitment? Read the <a href="privacy.html" style="color:#e67e22; font-weight: 600;">Privacy Policy</a> — we protect your data like grandma's secret orange preserve recipe.</p>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-address">
+      📍 Xpress Food Lab – Culinary Headquarters<br>
+      46 Orange Grove Avenue, Suite 102,<br>
+      Orlando, FL 32801, USA<br>
+      📞 <a href="tel:+14075551234">+1 (407) 555-ORANGE (67264)</a><br>
+      ✉ hello@xpressfoodlab.com (demo)
+    </div>
+    <div class="footer-copyright">
+      © 2026 Xpress Food Lab — Orange Zest & Science.<br>
+      All recipes and content unique, cookie policy v1.2.
+    </div>
+  </div>
+  <hr style="max-width: 1300px; margin: 1rem auto 0 auto;">
+  <div style="text-align: center; font-size: 0.8rem; margin-top: 0.8rem;">🍊 Crafted with orange love — from our kitchen to yours. | <a href="privacy.html" style="color:#ffbc7a;">Privacy Policy</a> | <a href="terms.html" style="color:#ffbc7a;">Terms of Service</a> | <a href="cookies.html" style="color:#ffbc7a;">Cookies Policy</a></div>
+</footer>
+
+<script>
+  (function() {
+    // Helper functions to manage cookie consent simulation (UI + localStorage for demonstration)
+    // In real implementation, server-side or localStorage can store preferences.
+    // We'll use localStorage to remember user choices and reflect UI.
+    const STORAGE_KEY = 'xfl_cookie_preferences';
+    
+    function getPreferences() {
+      const defaultPref = { necessary: true, functional: true, analytics: true };
+      try {
+        const stored = localStorage.getItem(STORAGE_KEY);
+        if (stored) return JSON.parse(stored);
+        return defaultPref;
+      } catch(e) { return defaultPref; }
+    }
+    
+    function savePreferences(pref) {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(pref));
+      updatePanelCheckboxes(pref);
+      displayConsoleStatus(pref);
+    }
+    
+    function updatePanelCheckboxes(pref) {
+      const cbFunctional = document.getElementById('cbFunctional');
+      const cbAnalytics = document.getElementById('cbAnalytics');
+      if (cbFunctional) cbFunctional.checked = pref.functional === true;
+      if (cbAnalytics) cbAnalytics.checked = pref.analytics === true;
+    }
+    
+    function displayConsoleStatus(pref) {
+      console.log(`🍪 Xpress Food Lab | Cookie preferences updated: Functional=${pref.functional}, Analytics=${pref.analytics}`);
+      // optional user hint (non-intrusive)
+      let msg = '🍊 Cookie preferences saved. ';
+      if(!pref.functional) msg += 'Functional cookies disabled. ';
+      if(!pref.analytics) msg += 'Analytics cookies disabled. ';
+      if(pref.functional && pref.analytics) msg += 'Full zest experience enabled.';
+      // small floating notification not added to avoid clutter, but console fine
+    }
+    
+    function applyEssentialOnly() {
+      const newPref = { necessary: true, functional: false, analytics: false };
+      savePreferences(newPref);
+      alert('🍪 Essential-only cookies active. Functional & analytics cookies are now disabled. You can change anytime.');
+    }
+    
+    function applyAllCookies() {
+      const newPref = { necessary: true, functional: true, analytics: true };
+      savePreferences(newPref);
+      alert('🍊 All functional & performance cookies enabled! We’ll remember your preferences and improve anonymously. Thank you.');
+    }
+    
+    function initUI() {
+      const pref = getPreferences();
+      updatePanelCheckboxes(pref);
+      
+      const acceptEssential = document.getElementById('acceptEssentialBtn');
+      const acceptAll = document.getElementById('acceptAllBtn');
+      const openPrefBtn = document.getElementById('openPrefBtn');
+      const advancedPanel = document.getElementById('advancedPrefPanel');
+      const closePrefPanel = document.getElementById('closePrefPanel');
+      const savePrefBtn = document.getElementById('savePrefBtn');
+      
+      if (acceptEssential) acceptEssential.onclick = () => applyEssentialOnly();
+      if (acceptAll) acceptAll.onclick = () => applyAllCookies();
+      if (openPrefBtn) {
+        openPrefBtn.onclick = () => {
+          const currentPref = getPreferences();
+          updatePanelCheckboxes(currentPref);
+          advancedPanel.style.display = advancedPanel.style.display === 'none' ? 'block' : 'none';
+        };
+      }
+      if (closePrefPanel) {
+        closePrefPanel.onclick = () => { advancedPanel.style.display = 'none'; };
+      }
+      if (savePrefBtn) {
+        savePrefBtn.onclick = () => {
+          const functionalChecked = document.getElementById('cbFunctional').checked;
+          const analyticsChecked = document.getElementById('cbAnalytics').checked;
+          const newPref = { necessary: true, functional: functionalChecked, analytics: analyticsChecked };
+          savePreferences(newPref);
+          advancedPanel.style.display = 'none';
+          alert('🍊 Cookie preferences updated! Refresh page to apply fully (functional & analytics scripts will respect your choice).');
+        };
+      }
+    }
+    
+    // Also handle demo DNT simulation (just for transparency)
+    if (navigator.doNotTrack === "1" || window.doNotTrack === "1") {
+      console.log("🍊 DNT signal detected: Xpress Food Lab respects your choice — only essential cookies will be set.");
+      const dntPref = { necessary: true, functional: false, analytics: false };
+      savePreferences(dntPref);
+    }
+    
+    initUI();
+    console.log("🍪 Cookies Policy interface ready — Xpress Food Lab respects your privacy choices.");
+  })();
+</script>
+</body>
+</html>
